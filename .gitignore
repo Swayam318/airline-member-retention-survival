@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# the problem statement contains personal phone numbers: never publish it
+Problem Statement*.pdf
+# raw data is downloaded, not stored here (see README)
+data/raw/

@@ -1,0 +1,10 @@
+pandas==2.2.3
+numpy==2.2.4
+scipy==1.15.3
+scikit-learn==1.6.1
+lifelines==0.30.3
+lightgbm==4.6.0
+matplotlib==3.10.8
+reportlab==4.5.1
+streamlit==1.38.0
+pytest==9.2.0

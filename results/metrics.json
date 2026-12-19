@@ -1,0 +1,1143 @@
+{
+  "data_integrity": {
+    "members": 16737,
+    "cancellations": 2067,
+    "joiners_2012": 1686,
+    "joiners_2012_cancelled": 0,
+    "joiners_2013": 2397,
+    "joiners_2013_cancelled": 362,
+    "uncancelled_with_no_flights_2017_18_by_joining_year": {
+      "2012": 0.12752075919335706,
+      "2013": 0.0034398034398034397,
+      "2014": 0.0005042864346949068,
+      "2015": 0.0010378827192527244,
+      "2016": 0.001452081316553727,
+      "2017": 0.006126295947219604,
+      "2018": 0.13258505787443003
+    },
+    "joiners_2012_with_no_flights_2017_18": 215,
+    "earliest_cancellation": "2013-01",
+    "members_with_repeated_activity_months": 163,
+    "repeated_member_months": 3847,
+    "repeated_member_months_conflicting": 1753,
+    "members_with_flights_before_enrolment": 498,
+    "flight_rows_before_enrolment": 3199,
+    "negative_salaries": 20,
+    "salary_missing_share_by_education": {
+      "Bachelor": 0.0,
+      "College": 1.0,
+      "Doctor": 0.0,
+      "High School or Below": 0.0,
+      "Master": 0.0
+    }
+  },
+  "members_analysed": 15051,
+  "risk": {
+    "cancellations": 1422,
+    "in_spike_month": 723,
+    "share_in_spike_month": 0.5084388185654009,
+    "spike_month": {
+      "cancelled": 723,
+      "members": 10197,
+      "rate": 0.07090320682553693,
+      "ci95": [
+        0.06608135506469384,
+        0.07604825118269656
+      ]
+    },
+    "all_other_months": {
+      "cancelled": 699,
+      "members": 326069,
+      "rate": 0.002143718047407144,
+      "ci95": [
+        0.0019907241368099233,
+        0.0023084428625676783
+      ]
+    },
+    "first_year_excluding_spike": {
+      "cancelled": 264,
+      "members": 125986,
+      "rate": 0.002095470925340911,
+      "ci95": [
+        0.0018576896042283586,
+        0.0023636158061595843
+      ]
+    },
+    "after_first_year": {
+      "cancelled": 435,
+      "members": 200083,
+      "rate": 0.0021740977494339848,
+      "ci95": [
+        0.00197934590084714,
+        0.002387965777483635
+      ]
+    },
+    "growth_by_joining_year": {
+      "spike_month": {
+        "rates": {
+          "2013": 0.022939677145284623,
+          "2014": 0.05629565964761495,
+          "2015": 0.08904408555216063,
+          "2016": 0.10161090458488228,
+          "2017": 0.10945273631840796
+        },
+        "chi_square_p": 2.855775998760286e-32
+      },
+      "other_months": {
+        "rates": {
+          "2013": 0.0021293719191174004,
+          "2014": 0.002132219964723481,
+          "2015": 0.0023395020894173835,
+          "2016": 0.0020712200234571905,
+          "2017": 0.0017156054107555262
+        },
+        "chi_square_p": 0.6402410708116586
+      }
+    }
+  },
+  "joining_years": {
+    "spike_rate": {
+      "2013": {
+        "cancelled": 54,
+        "members": 2354,
+        "rate": 0.022939677145284623,
+        "ci95": [
+          0.01762415606838809,
+          0.029809734316784527
+        ]
+      },
+      "2014": {
+        "cancelled": 131,
+        "members": 2327,
+        "rate": 0.05629565964761495,
+        "ci95": [
+          0.04764102447603012,
+          0.06641288635171552
+        ]
+      },
+      "2015": {
+        "cancelled": 204,
+        "members": 2291,
+        "rate": 0.08904408555216063,
+        "ci95": [
+          0.07805892539658939,
+          0.10140513870264954
+        ]
+      },
+      "2016": {
+        "cancelled": 246,
+        "members": 2421,
+        "rate": 0.10161090458488228,
+        "ci95": [
+          0.09019963115650018,
+          0.11428448854847353
+        ]
+      },
+      "2017": {
+        "cancelled": 287,
+        "members": 2454,
+        "rate": 0.1169519152404238,
+        "ci95": [
+          0.10483151091178257,
+          0.13026972588069421
+        ]
+      },
+      "2018": {
+        "cancelled": 126,
+        "members": 1150,
+        "rate": 0.10956521739130434,
+        "ci95": [
+          0.09279559059978118,
+          0.12893467116231855
+        ]
+      }
+    },
+    "promotion_2018": {
+      "joining_months": [
+        "2018-02",
+        "2018-03",
+        "2018-04"
+      ],
+      "promotion": {
+        "cancelled": 101,
+        "members": 960,
+        "rate": 0.10520833333333333,
+        "ci95": [
+          0.08734762421019449,
+          0.1262160982935862
+        ]
+      },
+      "standard_joined_six_months_before": {
+        "cancelled": 148,
+        "members": 1197,
+        "rate": 0.12364243943191311,
+        "ci95": [
+          0.10618935277893989,
+          0.14350352927977628
+        ]
+      }
+    }
+  },
+  "cox": {
+    "joining_year_proportional_hazards_p": 0.5751575808663325,
+    "logrank_p": {
+      "Gender": 0.10463852721185561,
+      "Education": 0.7923854444958489,
+      "Marital Status": 0.6990462593284661,
+      "Province": 0.5323686050231833
+    }
+  },
+  "models": {
+    "log_loss": {
+      "Two rates (recent + month 8)": {
+        "2015": 21.150229968016138,
+        "2016": 23.802230769356907,
+        "2017": 22.074362479264767,
+        "2018": 22.666094302193713
+      },
+      "Small LightGBM (recent + month 8)": {
+        "2015": 21.178802416144865,
+        "2016": 23.819324475155582,
+        "2017": 22.137278401264677,
+        "2018": 22.732158059964185
+      },
+      "LightGBM (recent + month 8)": {
+        "2015": 21.352819701766876,
+        "2016": 24.053091120957262,
+        "2017": 22.57207411305854,
+        "2018": 23.35153561614976
+      },
+      "Smooth logistic (recent + month 8)": {
+        "2015": 21.29459320939827,
+        "2016": 25.523942182512545,
+        "2017": 22.39275256357315,
+        "2018": 22.81251644331557
+      },
+      "Cox (recent)": {
+        "2015": 22.327015706941882,
+        "2016": 24.421282574375788,
+        "2017": 24.085070665788262,
+        "2018": 23.59148909252365
+      },
+      "Kaplan-Meier (recent)": {
+        "2015": 21.20751551641826,
+        "2016": 24.090251995644444,
+        "2017": 22.514945921187916,
+        "2018": 22.995253609962774
+      },
+      "Spike logistic (all history + month 8)": {
+        "2015": 21.15143131571519,
+        "2016": 23.671637940349438,
+        "2017": 22.165612667834377,
+        "2018": 22.8860138102421
+      },
+      "LightGBM (all history)": {
+        "2015": 21.334007529508728,
+        "2016": 23.74682408843926,
+        "2017": 22.529864740624777,
+        "2018": 22.902861367274742
+      },
+      "Kaplan-Meier (all history)": {
+        "2015": 21.4151891476818,
+        "2016": 24.28949062532967,
+        "2017": 22.615549970909207,
+        "2018": 23.129166428886364
+      },
+      "Cox (all history)": {
+        "2015": 22.528108548897283,
+        "2016": 24.23720691869253,
+        "2017": 23.48941035135483,
+        "2018": 23.544286383765417
+      },
+      "Smooth logistic (all history)": {
+        "2015": 24.5897614469124,
+        "2016": 30.56434026589143,
+        "2017": 26.782815208523374,
+        "2018": 25.806533014464613
+      },
+      "Constant rate": {
+        "2015": 25.50518932999666,
+        "2016": 29.347631296384932,
+        "2017": 27.82161034531792,
+        "2018": 28.607761917838303
+      }
+    },
+    "small_lightgbm_settings": {
+      "settings_tried": 30,
+      "best_on_2015_2017": [
+        true,
+        100,
+        0.05,
+        2,
+        500
+      ],
+      "gap_2018_min": 0.0027254879642271135,
+      "gap_2018_max": 0.17783027899688975,
+      "ci_includes_zero": 7,
+      "better_than_chosen_2018": 0
+    },
+    "selection_mean": {
+      "Two rates (recent + month 8)": 22.342274405545936,
+      "Small LightGBM (recent + month 8)": 22.37846843085504,
+      "LightGBM (recent + month 8)": 22.659328311927556,
+      "Smooth logistic (recent + month 8)": 23.070429318494657,
+      "Cox (recent)": 23.611122982368645,
+      "Kaplan-Meier (recent)": 22.60423781108354,
+      "Spike logistic (all history + month 8)": 22.32956064129967,
+      "LightGBM (all history)": 22.53689878619092,
+      "Kaplan-Meier (all history)": 22.773409914640226,
+      "Cox (all history)": 23.418241939648215,
+      "Smooth logistic (all history)": 27.312305640442403,
+      "Constant rate": 27.55814365723317
+    },
+    "best_on_selection_years": "Spike logistic (all history + month 8)",
+    "chosen": "Two rates (recent + month 8)",
+    "rule": "simplest model within 0.05 of the best average log loss on 2015-2017",
+    "test": {
+      "member_months": 144552,
+      "scores": {
+        "Two rates (recent + month 8)": {
+          "log_loss_x1000": 22.666094302193713,
+          "auc": 0.7433386807791402,
+          "pr_auc": 0.060699339777070885,
+          "cancellations_actual": 645,
+          "cancellations_predicted": 603.4565812727708,
+          "spike_actual": 325,
+          "spike_predicted": 299.58847736625506,
+          "other_actual": 320,
+          "other_predicted": 303.8681039065156,
+          "recall_top5pct": 0.5209302325581395
+        },
+        "Small LightGBM (recent + month 8)": {
+          "log_loss_x1000": 22.732158059964185,
+          "auc": 0.7516592838301093,
+          "pr_auc": 0.062018957931432646,
+          "cancellations_actual": 645,
+          "cancellations_predicted": 635.1154484258701,
+          "spike_actual": 325,
+          "spike_predicted": 288.45480718741305,
+          "other_actual": 320,
+          "other_predicted": 346.66064123845695,
+          "recall_top5pct": 0.5162790697674419
+        },
+        "LightGBM (recent + month 8)": {
+          "log_loss_x1000": 23.35153561614976,
+          "auc": 0.7426437282950235,
+          "pr_auc": 0.06178547522294725,
+          "cancellations_actual": 645,
+          "cancellations_predicted": 551.8092791633718,
+          "spike_actual": 325,
+          "spike_predicted": 244.6557772041507,
+          "other_actual": 320,
+          "other_predicted": 307.1535019592211,
+          "recall_top5pct": 0.5224806201550387
+        },
+        "Smooth logistic (recent + month 8)": {
+          "log_loss_x1000": 22.81251644331557,
+          "auc": 0.7450088270293858,
+          "pr_auc": 0.06521162084145805,
+          "cancellations_actual": 645,
+          "cancellations_predicted": 727.605505030631,
+          "spike_actual": 325,
+          "spike_predicted": 353.84268357696055,
+          "other_actual": 320,
+          "other_predicted": 373.7628214536704,
+          "recall_top5pct": 0.517829457364341
+        },
+        "Cox (recent)": {
+          "log_loss_x1000": 23.59148909252365,
+          "auc": 0.7411625768429363,
+          "pr_auc": 0.06413742851502915,
+          "cancellations_actual": 645,
+          "cancellations_predicted": 626.1209279851612,
+          "spike_actual": 325,
+          "spike_predicted": 290.84413864474806,
+          "other_actual": 320,
+          "other_predicted": 335.27678934041325,
+          "recall_top5pct": 0.517829457364341
+        },
+        "Kaplan-Meier (recent)": {
+          "log_loss_x1000": 22.995253609962774,
+          "auc": 0.7404981727270784,
+          "pr_auc": 0.06343782377510229,
+          "cancellations_actual": 645,
+          "cancellations_predicted": 609.7678342029061,
+          "spike_actual": 325,
+          "spike_predicted": 299.58847736625506,
+          "other_actual": 320,
+          "other_predicted": 310.1793568366511,
+          "recall_top5pct": 0.5162790697674419
+        },
+        "Spike logistic (all history + month 8)": {
+          "log_loss_x1000": 22.8860138102421,
+          "auc": 0.7529048987979586,
+          "pr_auc": 0.06276667000883017,
+          "cancellations_actual": 645,
+          "cancellations_predicted": 782.1335312222283,
+          "spike_actual": 325,
+          "spike_predicted": 476.01213901596907,
+          "other_actual": 320,
+          "other_predicted": 306.1213922062592,
+          "recall_top5pct": 0.5147286821705427
+        },
+        "LightGBM (all history)": {
+          "log_loss_x1000": 22.902861367274742,
+          "auc": 0.7403488407107023,
+          "pr_auc": 0.0654390779180636,
+          "cancellations_actual": 645,
+          "cancellations_predicted": 675.5012764789024,
+          "spike_actual": 325,
+          "spike_predicted": 315.4688563734061,
+          "other_actual": 320,
+          "other_predicted": 360.03242010549616,
+          "recall_top5pct": 0.5224806201550387
+        },
+        "Kaplan-Meier (all history)": {
+          "log_loss_x1000": 23.129166428886364,
+          "auc": 0.7384990349333601,
+          "pr_auc": 0.06346990807774112,
+          "cancellations_actual": 645,
+          "cancellations_predicted": 515.5951265545699,
+          "spike_actual": 325,
+          "spike_predicted": 198.52897911150342,
+          "other_actual": 320,
+          "other_predicted": 317.0661474430665,
+          "recall_top5pct": 0.517829457364341
+        },
+        "Cox (all history)": {
+          "log_loss_x1000": 23.544286383765417,
+          "auc": 0.7377548850859375,
+          "pr_auc": 0.06071876653268933,
+          "cancellations_actual": 645,
+          "cancellations_predicted": 765.4466015104126,
+          "spike_actual": 325,
+          "spike_predicted": 309.0195934190723,
+          "other_actual": 320,
+          "other_predicted": 456.4270080913403,
+          "recall_top5pct": 0.5162790697674419
+        },
+        "Smooth logistic (all history)": {
+          "log_loss_x1000": 25.806533014464613,
+          "auc": 0.7414330465255796,
+          "pr_auc": 0.04402998721904107,
+          "cancellations_actual": 645,
+          "cancellations_predicted": 640.6053796634785,
+          "spike_actual": 325,
+          "spike_predicted": 56.47624880839369,
+          "other_actual": 320,
+          "other_predicted": 584.1291308550849,
+          "recall_top5pct": 0.5147286821705427
+        },
+        "Constant rate": {
+          "log_loss_x1000": 28.607761917838303,
+          "auc": 0.5,
+          "pr_auc": 0.004462062095301345,
+          "cancellations_actual": 645,
+          "cancellations_predicted": 611.2807836653125,
+          "spike_actual": 325,
+          "spike_predicted": 11.840626170948,
+          "other_actual": 320,
+          "other_predicted": 599.4401574943645,
+          "recall_top5pct": 0.05581395348837209
+        }
+      },
+      "gap_to_chosen_ci95": {
+        "Small LightGBM (recent + month 8)": [
+          0.009075082035349912,
+          0.1174013102114644
+        ],
+        "LightGBM (recent + month 8)": [
+          0.5164010677028873,
+          0.8604878620501002
+        ],
+        "Smooth logistic (recent + month 8)": [
+          0.0501408463653321,
+          0.2477472094340574
+        ],
+        "Cox (recent)": [
+          0.5915319663592971,
+          1.2884681002390086
+        ],
+        "Kaplan-Meier (recent)": [
+          0.20006524924602573,
+          0.45950122458328413
+        ],
+        "Spike logistic (all history + month 8)": [
+          0.09101159476768929,
+          0.3417043072153161
+        ],
+        "LightGBM (all history)": [
+          0.12875600348084915,
+          0.3497921331714447
+        ],
+        "Kaplan-Meier (all history)": [
+          0.3081719784893926,
+          0.6150956527508532
+        ],
+        "Cox (all history)": [
+          0.557415217760502,
+          1.2230319254991013
+        ],
+        "Smooth logistic (all history)": [
+          2.6877921548855275,
+          3.5839861342295904
+        ],
+        "Constant rate": [
+          5.1735772517816585,
+          6.70779591917969
+        ]
+      },
+      "rates_used": {
+        "month_8": 0.10699588477366255,
+        "other": 0.002143660081737933
+      },
+      "monthly": {
+        "2018-01": {
+          "actual": 51,
+          "predicted": 47.39597304750339,
+          "range95": [
+            34,
+            61
+          ]
+        },
+        "2018-02": {
+          "actual": 46,
+          "predicted": 44.56375491730586,
+          "range95": [
+            32,
+            59
+          ]
+        },
+        "2018-03": {
+          "actual": 53,
+          "predicted": 46.640485526206376,
+          "range95": [
+            34,
+            61
+          ]
+        },
+        "2018-04": {
+          "actual": 42,
+          "predicted": 46.429760132620196,
+          "range95": [
+            33,
+            61
+          ]
+        },
+        "2018-05": {
+          "actual": 47,
+          "predicted": 47.072483918515104,
+          "range95": [
+            34,
+            61
+          ]
+        },
+        "2018-06": {
+          "actual": 46,
+          "predicted": 46.9256940887546,
+          "range95": [
+            34,
+            61
+          ]
+        },
+        "2018-07": {
+          "actual": 40,
+          "predicted": 46.064044507573016,
+          "range95": [
+            33,
+            60
+          ]
+        },
+        "2018-08": {
+          "actual": 78,
+          "predicted": 48.12325159719316,
+          "range95": [
+            35,
+            63
+          ]
+        },
+        "2018-09": {
+          "actual": 52,
+          "predicted": 46.77983985556025,
+          "range95": [
+            34,
+            61
+          ]
+        },
+        "2018-10": {
+          "actual": 55,
+          "predicted": 57.71504382260444,
+          "range95": [
+            43,
+            74
+          ]
+        },
+        "2018-11": {
+          "actual": 63,
+          "predicted": 61.794310762433746,
+          "range95": [
+            47,
+            78
+          ]
+        },
+        "2018-12": {
+          "actual": 72,
+          "predicted": 63.9519390965006,
+          "range95": [
+            48,
+            81
+          ]
+        }
+      },
+      "spike_month": {
+        "cancelled": 325,
+        "members": 2800,
+        "rate": 0.11607142857142858,
+        "ci95": [
+          0.10472945513600196,
+          0.1284654585852297
+        ]
+      },
+      "other_months": {
+        "cancelled": 320,
+        "members": 141752,
+        "rate": 0.0022574637394886846,
+        "ci95": [
+          0.0020235230813121937,
+          0.0025183821603551103
+        ]
+      }
+    }
+  },
+  "behaviour": {
+    "spike_month": {
+      "train_months": [
+        "2017-07",
+        "2017-12"
+      ],
+      "train_rows": 1182,
+      "train_cancellations": 142,
+      "test_rows": 2776,
+      "test_cancellations": 321,
+      "models": {
+        "behaviour_logistic": {
+          "auc": 0.46919060217878195,
+          "auc_ci95": [
+            0.436860825509668,
+            0.5034256539696328
+          ],
+          "permutation_p": 0.9685157421289355
+        },
+        "behaviour_lightgbm": {
+          "auc": 0.47279885287194423,
+          "auc_ci95": [
+            0.4403618527260852,
+            0.5060873402687366
+          ],
+          "permutation_p": 0.9355322338830585
+        },
+        "demographics_logistic": {
+          "auc": 0.49399661191160515,
+          "auc_ci95": [
+            0.4599944879386723,
+            0.5285674869787215
+          ],
+          "permutation_p": 0.6486756621689156
+        }
+      },
+      "mean_behaviour_stayed": {
+        "flights_6m": 17.95,
+        "flights_last_month": 1.93,
+        "active_months": 3.53,
+        "trend": -2.72,
+        "months_since_flight": 0.79,
+        "km_6m": 27011.64,
+        "earned_6m": 36158.61,
+        "redeemed_6m": 242.61
+      },
+      "mean_behaviour_cancelled": {
+        "flights_6m": 17.35,
+        "flights_last_month": 1.74,
+        "active_months": 3.63,
+        "trend": -1.89,
+        "months_since_flight": 0.71,
+        "km_6m": 26076.4,
+        "earned_6m": 34101.47,
+        "redeemed_6m": 237.93
+      }
+    },
+    "other_months": {
+      "train_months": [
+        "2017-07",
+        "2017-12"
+      ],
+      "train_rows": 52371,
+      "train_cancellations": 118,
+      "test_rows": 122897,
+      "test_cancellations": 293,
+      "models": {
+        "behaviour_logistic": {
+          "auc": 0.48932161013849296,
+          "auc_ci95": [
+            0.4571516196772889,
+            0.5215487231020699
+          ],
+          "permutation_p": 0.7365269461077845
+        },
+        "behaviour_lightgbm": {
+          "auc": 0.5226265243310046,
+          "auc_ci95": [
+            0.4913353922830973,
+            0.5553231413351238
+          ],
+          "permutation_p": 0.11776447105788423
+        },
+        "demographics_logistic": {
+          "auc": 0.5111612702868793,
+          "auc_ci95": [
+            0.48043283213363036,
+            0.5470238917947503
+          ],
+          "permutation_p": 0.2694610778443114
+        }
+      },
+      "mean_behaviour_stayed": {
+        "flights_6m": 9.96,
+        "flights_last_month": 1.64,
+        "active_months": 3.58,
+        "trend": 0.06,
+        "months_since_flight": 0.68,
+        "km_6m": 14930.57,
+        "earned_6m": 15494.57,
+        "redeemed_6m": 246.25
+      },
+      "mean_behaviour_cancelled": {
+        "flights_6m": 10.28,
+        "flights_last_month": 1.57,
+        "active_months": 3.61,
+        "trend": -0.17,
+        "months_since_flight": 0.66,
+        "km_6m": 15706.78,
+        "earned_6m": 16316.39,
+        "redeemed_6m": 221.25
+      }
+    }
+  },
+  "value": {
+    "months": [
+      "2017-06",
+      "2017-12",
+      "2018-06"
+    ],
+    "correlation_with_next_6m_km": {
+      "Distance flown, last 6 months": [
+        -0.005,
+        0.02,
+        0.012
+      ],
+      "Flights, last 6 months": [
+        -0.003,
+        0.025,
+        0.005
+      ],
+      "Points redeemed, last 6 months": [
+        -0.004,
+        -0.01,
+        -0.001
+      ],
+      "CLV recorded by the airline": [
+        0.025,
+        0.01,
+        0.018
+      ],
+      "Card tier": [
+        0.012,
+        0.014,
+        0.017
+      ],
+      "Salary": [
+        0.017,
+        -0.003,
+        -0.004
+      ],
+      "Education level": [
+        0.017,
+        -0.001,
+        -0.005
+      ],
+      "Length of membership": [
+        0.006,
+        -0.001,
+        -0.01
+      ]
+    },
+    "members_at_last_month": 10193,
+    "by_clv_quarter": {
+      "lowest": 15144.721459395842,
+      "2nd": 15411.851706551588,
+      "3rd": 15442.096191597959,
+      "highest": 15546.369701726844
+    },
+    "by_past_km_quarter": {
+      "lowest": 15326.256963515105,
+      "2nd": 15351.822998430142,
+      "3rd": 15306.218210361067,
+      "highest": 15560.657770800628
+    },
+    "cancel_rate_by_clv_quarter": {
+      "lowest": 0.023006134969325152,
+      "2nd": 0.02072141212586339,
+      "3rd": 0.023023791250959325,
+      "highest": 0.023014959723820484
+    },
+    "all_signals_model": {
+      "rank_correlation": 0.01168443603289483,
+      "r2": -0.05241532732109677
+    },
+    "promotion_2018": {
+      "jul_dec_2018_km": {
+        "promotion": {
+          "members": 852,
+          "mean": 45004.1103286385,
+          "median": 43592.5
+        },
+        "others": {
+          "members": 10697,
+          "mean": 15357.943442086565,
+          "median": 14887.0
+        },
+        "joined_nov17_to_jan18_or_may18": {
+          "members": 728,
+          "mean": 15274.92857142857
+        }
+      },
+      "feb_apr_2017_joiners_jul_dec_2017_km": {
+        "members": 543,
+        "mean": 15570.46961325967
+      },
+      "ratio": 2.9303474451735663,
+      "ratio_ci95": [
+        2.814217221044549,
+        3.0438398623718226
+      ],
+      "monthly_km": {
+        "2018-03": {
+          "promotion": 2474.713310580205,
+          "others": 2261.743084501705,
+          "by_joining_month": {
+            "2018-02": 2474.713310580205
+          }
+        },
+        "2018-04": {
+          "promotion": 1957.2637540453075,
+          "others": 1780.3042692783113,
+          "by_joining_month": {
+            "2018-02": 1885.126712328767,
+            "2018-03": 2021.877300613497
+          }
+        },
+        "2018-05": {
+          "promotion": 9522.041666666666,
+          "others": 2555.974505872243,
+          "by_joining_month": {
+            "2018-02": 9658.150684931506,
+            "2018-03": 10083.716923076923,
+            "2018-04": 8873.97084548105
+          }
+        },
+        "2018-06": {
+          "promotion": 12330.7875,
+          "others": 3086.2692415862,
+          "by_joining_month": {
+            "2018-02": 13528.191780821919,
+            "2018-03": 11261.07076923077,
+            "2018-04": 12325.002915451894
+          }
+        },
+        "2018-07": {
+          "promotion": 13283.470833333333,
+          "others": 3525.641867718558,
+          "by_joining_month": {
+            "2018-02": 14270.369863013699,
+            "2018-03": 12415.803076923077,
+            "2018-04": 13265.446064139942
+          }
+        },
+        "2018-08": {
+          "promotion": 11538.76150627615,
+          "others": 2928.2581607740303,
+          "by_joining_month": {
+            "2018-02": 11991.285223367697,
+            "2018-03": 12263.345679012345,
+            "2018-04": 10464.129032258064
+          }
+        },
+        "2018-09": {
+          "promotion": 4293.94554973822,
+          "others": 2246.854062722737,
+          "by_joining_month": {
+            "2018-02": 4172.089655172414,
+            "2018-03": 3955.296296296296,
+            "2018-04": 4719.3431085043985
+          }
+        },
+        "2018-10": {
+          "promotion": 4133.796756756757,
+          "others": 2048.6955719557195,
+          "by_joining_month": {
+            "2018-02": 4150.830769230769,
+            "2018-03": 3954.1111111111113,
+            "2018-04": 4291.536656891496
+          }
+        },
+        "2018-11": {
+          "promotion": 3650.5296089385474,
+          "others": 1958.886418685121,
+          "by_joining_month": {
+            "2018-02": 4303.8,
+            "2018-03": 3435.496598639456,
+            "2018-04": 3337.8299120234606
+          }
+        },
+        "2018-12": {
+          "promotion": 8065.098591549296,
+          "others": 2675.431289281468,
+          "by_joining_month": {
+            "2018-02": 9701.492307692308,
+            "2018-03": 7689.329896907217,
+            "2018-04": 7014.887043189368
+          }
+        }
+      },
+      "clv_correlation_within_promotion": 0.0693573550268762
+    },
+    "share_of_months_with_no_redemption_members_who_stayed": 0.9215682320486553,
+    "average_km_by_calendar_month": {
+      "1": 1541.260096196576,
+      "2": 1515.2951561777977,
+      "3": 2103.7533307819194,
+      "4": 1715.4022415440681,
+      "5": 2198.5906648573014,
+      "6": 2700.454221425588,
+      "7": 3012.695262819573,
+      "8": 2547.202144543359,
+      "9": 1929.6839906803464,
+      "10": 1769.2600536098053,
+      "11": 1686.6687075566297,
+      "12": 2295.8585431385504
+    }
+  },
+  "segments": {
+    "2017-06": {
+      "Approaching month 8": {
+        "members": 397,
+        "cancelled": 57,
+        "cancel_rate": 0.14357682619647355,
+        "flew_again_rate": 0.9567430025445293
+      },
+      "New member": {
+        "members": 1241,
+        "cancelled": 97,
+        "cancel_rate": 0.0781627719580983,
+        "flew_again_rate": 0.986863711001642
+      },
+      "Quiet": {
+        "members": 41,
+        "cancelled": 0,
+        "cancel_rate": 0.0,
+        "flew_again_rate": 0.8536585365853658
+      },
+      "Settled": {
+        "members": 7973,
+        "cancelled": 108,
+        "cancel_rate": 0.013545716794180358,
+        "flew_again_rate": 0.9950657894736842
+      }
+    },
+    "2017-12": {
+      "Approaching month 8": {
+        "members": 430,
+        "cancelled": 55,
+        "cancel_rate": 0.12790697674418605,
+        "flew_again_rate": 0.9454976303317536
+      },
+      "New member": {
+        "members": 1229,
+        "cancelled": 102,
+        "cancel_rate": 0.08299430431244914,
+        "flew_again_rate": 0.9926289926289926
+      },
+      "Quiet": {
+        "members": 44,
+        "cancelled": 0,
+        "cancel_rate": 0.0,
+        "flew_again_rate": 0.7272727272727273
+      },
+      "Settled": {
+        "members": 8916,
+        "cancelled": 121,
+        "cancel_rate": 0.013571108120233289,
+        "flew_again_rate": 0.9938830992297236
+      }
+    },
+    "2018-06": {
+      "Approaching month 8": {
+        "members": 394,
+        "cancelled": 59,
+        "cancel_rate": 0.14974619289340102,
+        "flew_again_rate": 0.9565217391304348
+      },
+      "New member": {
+        "members": 1672,
+        "cancelled": 147,
+        "cancel_rate": 0.08791866028708134,
+        "flew_again_rate": 0.9530120481927711
+      },
+      "Quiet": {
+        "members": 62,
+        "cancelled": 0,
+        "cancel_rate": 0.0,
+        "flew_again_rate": 0.6935483870967742
+      },
+      "Settled": {
+        "members": 9885,
+        "cancelled": 149,
+        "cancel_rate": 0.01507334344967122,
+        "flew_again_rate": 0.9948906601267117
+      }
+    }
+  },
+  "quiet_by_month": {
+    "2017-06": {
+      "members": 41,
+      "flew_again_rate": 0.8536585365853658
+    },
+    "2017-07": {
+      "members": 32,
+      "flew_again_rate": 0.8125
+    },
+    "2017-08": {
+      "members": 31,
+      "flew_again_rate": 0.8064516129032258
+    },
+    "2017-09": {
+      "members": 24,
+      "flew_again_rate": 0.75
+    },
+    "2017-10": {
+      "members": 31,
+      "flew_again_rate": 0.8064516129032258
+    },
+    "2017-11": {
+      "members": 36,
+      "flew_again_rate": 0.6666666666666666
+    },
+    "2017-12": {
+      "members": 44,
+      "flew_again_rate": 0.7272727272727273
+    },
+    "2018-01": {
+      "members": 60,
+      "flew_again_rate": 0.7166666666666667
+    },
+    "2018-02": {
+      "members": 67,
+      "flew_again_rate": 0.746268656716418
+    },
+    "2018-03": {
+      "members": 70,
+      "flew_again_rate": 0.7428571428571429
+    },
+    "2018-04": {
+      "members": 55,
+      "flew_again_rate": 0.6727272727272727
+    },
+    "2018-05": {
+      "members": 65,
+      "flew_again_rate": 0.7230769230769231
+    },
+    "2018-06": {
+      "members": 62,
+      "flew_again_rate": 0.6935483870967742
+    },
+    "2018-07": {
+      "members": 52
+    },
+    "2018-08": {
+      "members": 50
+    },
+    "2018-09": {
+      "members": 50
+    },
+    "2018-10": {
+      "members": 50
+    },
+    "2018-11": {
+      "members": 74
+    },
+    "2018-12": {
+      "members": 108
+    }
+  },
+  "business": {
+    "contacts": 2800,
+    "contacts_per_month": 233.33333333333334,
+    "cancellations_in_month_8": 325,
+    "share_of_all_cancellations": 0.5038759689922481,
+    "contacts_per_member_kept": {
+      "10%": 86.15384615384615,
+      "20%": 43.07692307692307,
+      "30%": 28.717948717948715
+    },
+    "break_even_profit_per_kept_member": {
+      "5": {
+        "10%": 430.7692307692308,
+        "20%": 215.3846153846154,
+        "30%": 143.5897435897436
+      },
+      "15": {
+        "10%": 1292.3076923076922,
+        "20%": 646.1538461538461,
+        "30%": 430.7692307692308
+      },
+      "30": {
+        "10%": 2584.6153846153843,
+        "20%": 1292.3076923076922,
+        "30%": 861.5384615384615
+      }
+    },
+    "left_by_month_12": 0.12600366737857915,
+    "chance_30%_test_detects_20%_cut": 0.4461799578171115,
+    "experiment": {
+      "20%": {
+        "members_per_group": 3018,
+        "months_to_enrol": 25.86857142857143,
+        "months_to_result": 31.86857142857143
+      },
+      "30%": {
+        "members_per_group": 1280,
+        "months_to_enrol": 10.971428571428572,
+        "months_to_result": 16.97142857142857
+      },
+      "40%": {
+        "members_per_group": 685,
+        "months_to_enrol": 5.871428571428571,
+        "months_to_result": 11.87142857142857
+      }
+    }
+  },
+  "conclusions_checked": [
+    "about half of cancellations fall in month 8",
+    "background risk does not change by joining year",
+    "two-rate model chosen",
+    "no model is significantly better on 2018",
+    "no behaviour or demographic model is significantly better than chance",
+    "no demographic log-rank test is significant",
+    "eight signals do not predict future flying of established members",
+    "promotion joiners fly well over twice as much",
+    "promotion joiners flew near-normal amounts until April 2018, then jumped in May",
+    "promotion month-8 rate is not clearly different",
+    "no small LightGBM setting beats the chosen model on 2018",
+    "approaching members cancel most in every snapshot"
+  ]
+}
